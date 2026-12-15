@@ -5,7 +5,7 @@
     <link>https://zntshul.org/shiurim-2/</link>
     <description>A short daily shiur on the Kitzur Shulchan Aruch with Rabbi Shmuel Weiner of Khal Zichron Nosson Tzvi in Jerusalem. Each episode takes a few simanim and explains the halachos clearly and practically, in about 5 to 20 minutes. The series starts at the beginning, with the halachos of waking up and getting dressed, and moves through the day: washing, tefilin, tzitzis, mezuzah, brachos, and tefillah.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:26:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:22:06 +0000</lastBuildDate>
     <atom:link href="https://composeanew-commits.github.io/kitzur-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Rabbi Shmuel Weiner</itunes:author>
     <itunes:summary>A short daily shiur on the Kitzur Shulchan Aruch with Rabbi Shmuel Weiner of Khal Zichron Nosson Tzvi in Jerusalem. Each episode takes a few simanim and explains the halachos clearly and practically, in about 5 to 20 minutes. The series starts at the beginning, with the halachos of waking up and getting dressed, and moves through the day: washing, tefilin, tzitzis, mezuzah, brachos, and tefillah.</itunes:summary>
@@ -19,6 +19,18 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Kitzur Shulchan Aruch 35:4-9 , 36:1-10 | Halachos of Challah and salting the meat</title>
+      <description>Kitzur Shulchan Aruch 35:4-9 , 36:1-10 | Halachos of Challah and salting the meat
+
+Daily Kitzur Shulchan Aruch shiur by Rabbi Shmuel Weiner, Khal Zichron Nosson Tzvi, Jerusalem.</description>
+      <enclosure url="https://zntshul.org/wp-content/uploads/2026/12/71-Kitzur-Siman-35-sif-4-end-Siman-36-Halachos-of-Challah-and-salting-the-meat.mp3" length="6339500" type="audio/mpeg" />
+      <guid isPermaLink="false">https://zntshul.org/wp-content/uploads/2026/12/71-Kitzur-Siman-35-sif-4-end-Siman-36-Halachos-of-Challah-and-salting-the-meat.mp3</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>13:12</itunes:duration>
+      <itunes:episode>71</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Kitzur Shulchan Aruch 34:14-35 | Halachos of Tzedakah and Challah</title>
       <description>Kitzur Shulchan Aruch 34:14-35 | Halachos of Tzedakah and Challah
